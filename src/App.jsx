@@ -480,7 +480,7 @@ function Hero() {
         }}>
           <span style={{ width: 8, height: 8, borderRadius: "50%", background: "#4ade80", animation: "pulse 2s infinite" }} />
           <span className="font-mono" style={{ fontSize: 11, color: "rgba(0,240,255,0.8)", letterSpacing: "0.1em" }}>
-            DATACURATE TECHNOLOGY // EST. 2019
+            DATACREPE TECHNOLOGY // EST. 2019
           </span>
         </div>
 
@@ -1342,7 +1342,7 @@ function Contact() {
         },
         body: JSON.stringify({
           access_key: "e79e4437-dd4a-4052-ac67-f0ba26bd4729",
-          subject: `DataCurate 新諮詢 - ${formData.name}`,
+          subject: `Datacrepe 新諮詢 - ${formData.name}`,
           from_name: formData.name,
           email: formData.email,
           message: `
@@ -1540,7 +1540,7 @@ function Footer() {
               </span>
             </div>
             <p style={{ fontSize: 12, color: "rgba(255,255,255,0.25)", lineHeight: 1.7, marginBottom: 16 }}>
-              DataCurate Technology Co., Ltd.
+              DataCrepe Technology Co., Ltd.
               <br />融合設計美學與系統工程的混合型數位公司。
             </p>
             <div style={{ display: "flex", gap: 8 }}>
@@ -1574,9 +1574,9 @@ function Footer() {
           <div>
             <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", letterSpacing: "0.12em", marginBottom: 16 }}>CONTACT</h4>
             <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: 13, color: "rgba(255,255,255,0.25)" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Mail size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> hello@datacurate.tw</div>
-              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Phone size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> (02) 2345-6789</div>
-              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><MapPin size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> 台北市信義區信義路五段 7 號 15F</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Mail size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> datacrepe.info@gmail.com</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Phone size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> 0900-605-416</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><MapPin size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> 台北市信義區信義路五段 109 號 5F 之 8 </div>
             </div>
           </div>
 
@@ -1596,14 +1596,14 @@ function Footer() {
 
         {/* Trust badges */}
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: 24, padding: "32px 0", borderTop: "1px solid rgba(255,255,255,0.04)", borderBottom: "1px solid rgba(255,255,255,0.04)", marginBottom: 32 }}>
-          {["ISO 27001 Certified", "AWS Partner", "Google Cloud Partner", "Awwwards Winner", "OWASP Compliant"].map((b, i) => (
+          {["ISO 27001 standards", "AWS Cloud", "Google Cloud Platform", "Awwwards Style", "OWASP Best Practice"].map((b, i) => (
             <span key={i} className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.15)", letterSpacing: "0.12em" }}>{b}</span>
           ))}
         </div>
 
         {/* Bottom */}
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16, fontSize: 11, color: "rgba(255,255,255,0.15)" }}>
-          <span>© 2025 DataCurate Technology Co., Ltd. 數萃科技股份有限公司 | 統編：90123456</span>
+          <span>© 2026 DataCrepe Technology Co., Ltd. 數萃科技股份有限公司 | 23088358</span>
           <div style={{ display: "flex", gap: 16 }}>
             {["隱私權政策", "服務條款", "Sitemap"].map((l, i) => (
               <a key={i} href="#" style={{ color: "inherit", textDecoration: "none", transition: "color 0.2s" }}
