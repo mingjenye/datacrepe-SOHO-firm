@@ -286,7 +286,7 @@ function CodeBlock({ code, lang = "tsx" }) {
         <div style={{ width: 12, height: 12, borderRadius: "50%", background: "rgba(239,68,68,0.7)" }} />
         <div style={{ width: 12, height: 12, borderRadius: "50%", background: "rgba(234,179,8,0.7)" }} />
         <div style={{ width: 12, height: 12, borderRadius: "50%", background: "rgba(34,197,94,0.7)" }} />
-        <span className="font-mono" style={{ marginLeft: 12, fontSize: 12, color: "rgba(255,255,255,0.3)" }}>{lang}</span>
+        <span className="font-mono" style={{ marginLeft: 12, fontSize: 12, color: "rgba(255,255,255,0.5)" }}>{lang}</span>
       </div>
       <pre style={{ padding: 16, fontSize: 13, lineHeight: 1.7, overflowX: "auto", margin: 0 }}>
         <code className="font-mono" style={{ color: "rgba(52,211,153,0.9)" }}>{code}</code>
@@ -334,7 +334,7 @@ function SectionHeader({ color, tag, title, highlight, desc }) {
       <h2 style={{ fontSize: "clamp(2rem, 5vw, 3.2rem)", fontWeight: 900, color: "#fff", marginBottom: desc ? 16 : 0, lineHeight: 1.2 }}>
         {title}<span style={{ color }}>{highlight}</span>
       </h2>
-      {desc && <p style={{ color: "rgba(255,255,255,0.3)", maxWidth: 560, marginBottom: 64, fontSize: 15, lineHeight: 1.7 }}>{desc}</p>}
+      {desc && <p style={{ color: "rgba(255,255,255,0.5)", maxWidth: 560, marginBottom: 64, fontSize: 15, lineHeight: 1.7 }}>{desc}</p>}
     </Reveal>
   );
 }
@@ -499,7 +499,7 @@ function Hero() {
         </h1>
 
         {/* Sub */}
-        <p style={{ maxWidth: 640, margin: "0 auto", fontSize: 17, color: "rgba(255,255,255,0.4)", marginBottom: 40, lineHeight: 1.8, ...fadeIn(0.6) }}>
+        <p style={{ maxWidth: 640, margin: "0 auto", fontSize: 17, color: "rgba(255,255,255,0.7)", marginBottom: 40, lineHeight: 1.8, ...fadeIn(0.6) }}>
           融合頂尖視覺設計與深度系統工程，為企業打造驅動商業成長的數位產品。
           <br />
           <span className="font-mono" style={{ color: "rgba(0,240,255,0.6)", fontSize: 13 }}>
@@ -529,11 +529,11 @@ function Hero() {
             style={{
               padding: "16px 32px", borderRadius: 999, fontWeight: 700,
               color: "rgba(255,255,255,0.8)", textDecoration: "none",
-              border: "1px solid rgba(255,255,255,0.1)",
+              border: "1px solid rgba(0,240,255,0.6)",
               transition: "all 0.2s",
             }}
-            onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(0,240,255,0.3)"; e.currentTarget.style.color = "#00f0ff"; }}
-            onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"; e.currentTarget.style.color = "rgba(255,255,255,0.8)"; }}
+            onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(0,240,255,0.8)"; e.currentTarget.style.color = "#00f0ff"; }}
+            onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(0,240,255,0.6)"; e.currentTarget.style.color = "rgba(255,255,255,0.8)"; }}
           >
             聯絡我們
           </a>
@@ -553,7 +553,7 @@ function Hero() {
               <div className="font-mono" style={{ fontSize: "clamp(1.3rem, 3vw, 1.8rem)", fontWeight: 900, color: "#fff" }}>
                 <AnimatedCounter end={d.n} suffix={d.s} />
               </div>
-              <div style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", marginTop: 4, letterSpacing: "0.1em" }}>{d.label}</div>
+              <div style={{ fontSize: 11, color: "rgba(255,255,255,0.5)", marginTop: 4, letterSpacing: "0.1em" }}>{d.label}</div>
             </div>
           ))}
         </div>
@@ -565,8 +565,8 @@ function Hero() {
         display: "flex", flexDirection: "column", alignItems: "center", gap: 8,
         animation: "bounce 2s infinite",
       }}>
-        <span className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.2)", letterSpacing: "0.2em" }}>SCROLL</span>
-        <ChevronDown size={16} style={{ color: "rgba(255,255,255,0.2)" }} />
+        <span className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.4)", letterSpacing: "0.2em" }}>SCROLL</span>
+        <ChevronDown size={16} style={{ color: "rgba(255,255,255,0.4)" }} />
       </div>
 
       <style>{`
@@ -673,7 +673,7 @@ function BentoSection() {
                     <div className="font-mono" style={{ fontSize: 48, fontWeight: 900, color: c.color, marginBottom: 8 }}>
                       <AnimatedCounter end={99.99} suffix="%" />
                     </div>
-                    <div className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", letterSpacing: "0.15em" }}>{c.tag}</div>
+                    <div className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.5)", letterSpacing: "0.15em" }}>{c.tag}</div>
                     <div style={{ marginTop: 12, display: "flex", gap: 4 }}>
                       {[...Array(4)].map((_, j) => (
                         <div key={j} style={{
@@ -735,17 +735,17 @@ function BentoSection() {
                       <span style={{ fontSize: isLarge ? 48 : 32 }}>{c.img}</span>
                     </div>
                     <h3 style={{ fontSize: isLarge ? 22 : 17, fontWeight: 700, color: "#fff", marginBottom: 8, transition: "color 0.2s" }}>{c.title}</h3>
-                    {c.desc && <p style={{ fontSize: isLarge ? 14 : 12, color: "rgba(255,255,255,0.3)", lineHeight: 1.7 }}>{c.desc}</p>}
+                    {c.desc && <p style={{ fontSize: isLarge ? 14 : 12, color: "rgba(255,255,255,0.5)", lineHeight: 1.7 }}>{c.desc}</p>}
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 16 }}>
+                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 24 }}>
                     <span className="font-mono" style={{ fontSize: 14, fontWeight: 700, color: c.color }}>{c.stats}</span>
                     {c.techs && (
                       <div style={{ display: "flex", gap: 4 }}>
                         {c.techs.map((t, j) => (
                           <span key={j} className="font-mono" style={{
                             fontSize: 9, padding: "2px 6px", borderRadius: 4,
-                            border: "1px solid rgba(255,255,255,0.06)",
-                            color: "rgba(255,255,255,0.2)",
+                            border: "1px solid rgba(255,255,255,0.12)",
+                            color: "rgba(255,255,255,0.4)",
                           }}>{t}</span>
                         ))}
                       </div>
@@ -819,10 +819,10 @@ function Solutions() {
                   </div>
                   <div>
                     <h3 style={{ fontSize: 20, fontWeight: 700, color: "#fff" }}>{s.title}</h3>
-                    <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.3)" }}>{s.sub}</span>
+                    <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.5)" }}>{s.sub}</span>
                   </div>
                 </div>
-                <p style={{ fontSize: 14, color: "rgba(255,255,255,0.35)", lineHeight: 1.7, marginBottom: 24 }}>{s.desc}</p>
+                <p style={{ fontSize: 14, color: "rgba(255,255,255,0.55)", lineHeight: 1.7, marginBottom: 24 }}>{s.desc}</p>
                 <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                   {s.items.map((item, j) => (
                     <div key={j} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, color: "rgba(255,255,255,0.5)" }}>
@@ -907,7 +907,7 @@ function TechStack() {
                   }}>{s.icon}</div>
                   <div>
                     <h3 style={{ fontWeight: 700, color: "#fff" }}>{s.quadrant}</h3>
-                    <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.3)" }}>{s.sub}</span>
+                    <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.5)" }}>{s.sub}</span>
                   </div>
                 </div>
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8 }}>
@@ -919,7 +919,7 @@ function TechStack() {
                         key={j}
                         style={{
                           padding: 12, borderRadius: 12,
-                          border: `1px solid ${isHovered ? "rgba(255,255,255,0.15)" : "rgba(255,255,255,0.06)"}`,
+                          border: `1px solid ${isHovered ? "rgba(255,255,255,0.25)" : "rgba(255,255,255,0.12)"}`,
                           background: "rgba(255,255,255,0.02)",
                           transition: "border-color 0.2s",
                         }}
@@ -933,7 +933,7 @@ function TechStack() {
                           overflow: "hidden",
                           transition: "all 0.3s ease",
                         }}>
-                          <p style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", marginTop: 4, lineHeight: 1.5 }}>{t.desc}</p>
+                          <p style={{ fontSize: 11, color: "rgba(255,255,255,0.7)", marginTop: 4, lineHeight: 1.5 }}>{t.desc}</p>
                         </div>
                       </div>
                     );
@@ -971,7 +971,7 @@ function CaseStudy() {
         <Reveal delay={0.1}>
           <GlassCard hover={false} style={{ marginTop: 48 }}>
             {/* Tabs */}
-            <div style={{ display: "flex", borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
+            <div style={{ display: "flex", borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
               <button style={tabStyle(mode === "story", "#00f0ff")} onClick={() => setMode("story")}>
                 <Eye size={16} /> 設計故事 Story Mode
               </button>
@@ -1005,7 +1005,7 @@ function CaseStudy() {
                   ].map((d, i) => (
                     <div key={i} style={{ textAlign: "center" }}>
                       <div className="font-mono" style={{ fontSize: 24, fontWeight: 900, color: "#34d399" }}>{d.n}</div>
-                      <div style={{ fontSize: 10, color: "rgba(255,255,255,0.3)", marginTop: 4 }}>{d.l}</div>
+                      <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)", marginTop: 4 }}>{d.l}</div>
                     </div>
                   ))}
                 </div>
@@ -1021,14 +1021,14 @@ function CaseStudy() {
                   ].map((s, i) => (
                     <GlassCard key={i} style={{ padding: 20 }}>
                       <span className="font-mono" style={{ fontSize: 11, color: "rgba(0,240,255,0.6)" }}>{s.step}</span>
-                      <p style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", marginTop: 8, lineHeight: 1.7 }}>{s.text}</p>
+                      <p style={{ fontSize: 13, color: "rgba(255,255,255,0.7)", marginTop: 8, lineHeight: 1.7 }}>{s.text}</p>
                     </GlassCard>
                   ))}
                 </div>
               ) : (
                 <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
                   {/* Architecture */}
-                  <div style={{ padding: 24, borderRadius: 12, border: "1px solid rgba(255,255,255,0.06)", background: "rgba(0,0,0,0.3)" }}>
+                  <div style={{ padding: 24, borderRadius: 12, border: "1px solid rgba(255,255,255,0.12)", background: "rgba(0,0,0,0.3)" }}>
                     <h4 className="font-mono" style={{ fontSize: 13, color: "#34d399", marginBottom: 16 }}>// 系統架構概覽</h4>
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))", gap: 12 }}>
                       {[
@@ -1043,11 +1043,11 @@ function CaseStudy() {
                       ].map((a, i) => (
                         <div key={i} style={{
                           padding: 12, borderRadius: 8, textAlign: "center",
-                          border: "1px solid rgba(52,211,153,0.1)",
+                          border: "1px solid rgba(52,211,153,0.2)",
                           background: "rgba(0,255,136,0.03)",
                         }}>
                           <div style={{ color: "rgba(52,211,153,0.7)", display: "flex", justifyContent: "center", marginBottom: 4 }}>{a.icon}</div>
-                          <div className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.3)" }}>{a.layer}</div>
+                          <div className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.5)" }}>{a.layer}</div>
                           <div className="font-mono" style={{ fontSize: 12, color: "rgba(52,211,153,0.8)", fontWeight: 600 }}>{a.tech}</div>
                         </div>
                       ))}
@@ -1120,15 +1120,15 @@ function Process() {
                 <div style={{ flex: 1 }}>
                   <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 4 }}>
                     <h3 style={{ fontSize: 17, fontWeight: 700, color: "#fff" }}>{s.title}</h3>
-                    <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.2)" }}>{s.sub}</span>
+                    <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.4)" }}>{s.sub}</span>
                   </div>
-                  <p style={{ fontSize: 13, color: "rgba(255,255,255,0.35)", marginBottom: 12, lineHeight: 1.7 }}>{s.desc}</p>
+                  <p style={{ fontSize: 13, color: "rgba(255,255,255,0.55)", marginBottom: 12, lineHeight: 1.7 }}>{s.desc}</p>
                   <div style={{ display: "flex", gap: 8 }}>
                     {s.tools.map((t, j) => (
                       <span key={j} className="font-mono" style={{
                         fontSize: 10, padding: "4px 8px", borderRadius: 6,
-                        border: "1px solid rgba(255,255,255,0.06)",
-                        color: "rgba(255,255,255,0.3)", background: "rgba(255,255,255,0.02)",
+                        border: "1px solid rgba(255,255,255,0.12)",
+                        color: "rgba(255,255,255,0.5)", background: "rgba(255,255,255,0.02)",
                       }}>{t}</span>
                     ))}
                   </div>
@@ -1166,11 +1166,11 @@ function Pricing() {
       <div style={{ maxWidth: 1280, margin: "0 auto", padding: "0 24px" }}>
         <Reveal>
           <div style={{ textAlign: "center", marginBottom: 64 }}>
-            <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", letterSpacing: "0.15em" }}>PRICING RANGE</span>
+            <span className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.5)", letterSpacing: "0.15em" }}>PRICING RANGE</span>
             <h2 style={{ fontSize: "clamp(2rem, 5vw, 3.2rem)", fontWeight: 900, color: "#fff", marginTop: 12 }}>
               方案<span style={{ color: "#00f0ff" }}>區間</span>
             </h2>
-            <p style={{ color: "rgba(255,255,255,0.3)", marginTop: 16, maxWidth: 480, margin: "16px auto 0", fontSize: 14 }}>以下為參考區間，實際報價依專案複雜度與需求範疇調整。</p>
+            <p style={{ color: "rgba(255,255,255,0.5)", marginTop: 16, maxWidth: 480, margin: "16px auto 0", fontSize: 14 }}>以下為參考區間，實際報價依專案複雜度與需求範疇調整。</p>
           </div>
         </Reveal>
 
@@ -1180,9 +1180,18 @@ function Pricing() {
               <GlassCard
                 style={{
                   padding: 32, position: "relative",
-                  borderColor: p.popular ? "rgba(0,240,255,0.3)" : undefined,
+                  border: p.popular ? "2px solid rgba(0,240,255,0.8)" : undefined,
+                  borderRadius: p.popular ? 20 : undefined,
                 }}
                 glow={p.popular ? p.color + "25" : ""}
+                onMouseEnter={p.popular ? (e) => {
+                  e.currentTarget.style.border = "2px solid rgba(0,240,255,1)";
+                  e.currentTarget.style.transform = "scale(1.01)";
+                } : undefined}
+                onMouseLeave={p.popular ? (e) => {
+                  e.currentTarget.style.border = "2px solid rgba(0,240,255,0.8)";
+                  e.currentTarget.style.transform = "scale(1)";
+                } : undefined}
               >
                 {p.popular && (
                   <div className="font-mono" style={{
@@ -1193,17 +1202,17 @@ function Pricing() {
                   }}>POPULAR</div>
                 )}
                 <div style={{ marginBottom: 24 }}>
-                  <span style={{ fontSize: 12, color: "rgba(255,255,255,0.3)" }}>{p.target}</span>
+                  <span style={{ fontSize: 12, color: "rgba(255,255,255,0.5)" }}>{p.target}</span>
                   <h3 style={{ fontSize: 20, fontWeight: 700, color: "#fff", marginTop: 4 }}>{p.tier}</h3>
-                  <span className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.2)" }}>{p.sub}</span>
+                  <span className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.4)" }}>{p.sub}</span>
                 </div>
                 <div style={{ marginBottom: 24 }}>
                   <span className="font-mono" style={{ fontSize: 28, fontWeight: 900, color: p.color }}>{p.price}</span>
-                  <span style={{ fontSize: 13, color: "rgba(255,255,255,0.3)", marginLeft: 4 }}>TWD</span>
+                  <span style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", marginLeft: 4 }}>TWD</span>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: 12, marginBottom: 32 }}>
                   {p.features.map((f, j) => (
-                    <div key={j} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, color: "rgba(255,255,255,0.45)" }}>
+                    <div key={j} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, color: "rgba(255,255,255,0.65)" }}>
                       <CheckCircle size={14} color={p.color} style={{ flexShrink: 0 }} /> {f}
                     </div>
                   ))}
@@ -1213,9 +1222,9 @@ function Pricing() {
                   style={{
                     display: "block", textAlign: "center", padding: 12, borderRadius: 12,
                     fontWeight: 700, fontSize: 14, textDecoration: "none",
-                    background: p.popular ? p.color : "transparent",
-                    color: p.popular ? "#0f172a" : p.color,
-                    border: p.popular ? "none" : `1px solid ${p.color}40`,
+                    background: "transparent",
+                    color: p.color,
+                    border: `1px solid ${p.color}40`,
                     transition: "transform 0.2s",
                   }}
                   onMouseEnter={(e) => (e.currentTarget.style.transform = "scale(1.02)")}
@@ -1242,10 +1251,10 @@ function About() {
         <div style={{ display: "grid", gap: 64, alignItems: "center" }} className="grid-cols-1 lg:grid-cols-2">
           <Reveal>
             <SectionHeader color="#a855f7" tag="ABOUT US" title="關於" highlight="數萃" />
-            <p style={{ color: "rgba(255,255,255,0.4)", lineHeight: 1.8, marginBottom: 24, marginTop: -48, fontSize: 15 }}>
+            <p className="mt-0 md:-mt-0" style={{ color: "rgba(255,255,255,0.7)", lineHeight: 2, marginBottom: 24, fontSize: 15 }}>
               「數萃」取自「數位精萃」——我們萃取數位技術的精華，為企業釀造出驅動商業成長的數位產品。
             </p>
-            <p style={{ color: "rgba(255,255,255,0.3)", lineHeight: 1.8, marginBottom: 32, fontSize: 14 }}>
+            <p style={{ color: "rgba(255,255,255,0.55)", lineHeight: 1.8, marginBottom: 32, fontSize: 14 }}>
               我們是一群同時熱愛像素級設計細節與乾淨程式碼的跨域團隊。在數萃，設計師理解 API、工程師在意間距——這就是我們能交付「視覺既強又穩定」產品的秘密。
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
@@ -1258,7 +1267,7 @@ function About() {
                   display: "flex", alignItems: "center", gap: 8,
                   padding: "8px 16px", borderRadius: 12,
                   border: "1px solid rgba(255,255,255,0.08)",
-                  fontSize: 14, color: "rgba(255,255,255,0.4)",
+                  fontSize: 14, color: "rgba(255,255,255,0.7)",
                 }}>
                   <span style={{ color: "#00f0ff" }}>{b.icon}</span>
                   {b.label}
@@ -1283,7 +1292,7 @@ function About() {
                   }}>👤</div>
                   <h4 style={{ fontWeight: 700, color: "#fff", fontSize: 14 }}>{m.name}</h4>
                   <span className="font-mono" style={{ fontSize: 10, color: m.color, display: "block", marginTop: 4 }}>{m.role}</span>
-                  <span style={{ fontSize: 10, color: "rgba(255,255,255,0.25)", display: "block", marginTop: 4 }}>{m.skill}</span>
+                  <span style={{ fontSize: 10, color: "rgba(255,255,255,0.45)", display: "block", marginTop: 4 }}>{m.skill}</span>
                 </GlassCard>
               ))}
             </div>
@@ -1315,7 +1324,7 @@ function Contact() {
 
   const inputStyle = {
     width: "100%", padding: "12px 16px", borderRadius: 12,
-    border: "1px solid rgba(255,255,255,0.08)", color: "#fff",
+    border: "1px solid rgba(255,255,255,0.12)", color: "#fff",
     fontSize: 14, outline: "none", transition: "border-color 0.2s",
     background: "rgba(255,255,255,0.03)",
     fontFamily: "inherit",
@@ -1384,11 +1393,11 @@ ${formData.message || "未提供"}
       <div style={{ maxWidth: 860, margin: "0 auto", padding: "0 24px" }}>
         <Reveal>
           <div style={{ textAlign: "center", marginBottom: 64 }}>
-            <span className="font-mono" style={{ fontSize: 11, color: "rgba(0,240,255,0.6)", letterSpacing: "0.15em" }}>START A PROJECT</span>
+            <span className="font-mono" style={{ fontSize: 11, color: "rgba(0,240,255,0.7)", letterSpacing: "0.15em" }}>START A PROJECT</span>
             <h2 style={{ fontSize: "clamp(2rem, 5vw, 3.2rem)", fontWeight: 900, color: "#fff", marginTop: 12 }}>
               開始您的<span style={{ color: "#00f0ff" }}>專案</span>
             </h2>
-            <p style={{ color: "rgba(255,255,255,0.3)", marginTop: 16, maxWidth: 480, margin: "16px auto 0", fontSize: 14 }}>告訴我們您的需求，我們將在 24 小時內回覆您。</p>
+            <p style={{ color: "rgba(255,255,255,0.5)", marginTop: 16, maxWidth: 480, margin: "16px auto 0", fontSize: 14 }}>告訴我們您的需求，我們將在 24 小時內回覆您。</p>
           </div>
         </Reveal>
 
@@ -1428,7 +1437,7 @@ ${formData.message || "未提供"}
                   type="button"
                   onClick={() => setStep(0)}
                   className="font-mono"
-                  style={{ fontSize: 12, color: "rgba(255,255,255,0.3)", background: "none", border: "none", cursor: "pointer", textAlign: "left", padding: 0, fontFamily: "inherit" }}
+                  style={{ fontSize: 12, color: "rgba(255,255,255,0.5)", background: "none", border: "none", cursor: "pointer", textAlign: "left", padding: 0, fontFamily: "inherit" }}
                 >
                   ← 返回
                 </button>
@@ -1440,7 +1449,7 @@ ${formData.message || "未提供"}
                     { label: "電話", ph: "09xx-xxx-xxx", field: "phone" },
                   ].map((f, i) => (
                     <div key={i}>
-                      <label className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", marginBottom: 6, display: "block" }}>
+                      <label className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.5)", marginBottom: 6, display: "block" }}>
                         {f.label} {f.required && <span style={{ color: "#ff4444" }}>*</span>}
                       </label>
                       <input
@@ -1451,13 +1460,13 @@ ${formData.message || "未提供"}
                         required={f.required}
                         style={inputStyle}
                         onFocus={(e) => (e.target.style.borderColor = "rgba(0,240,255,0.4)")}
-                        onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.08)")}
+                        onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.12)")}
                       />
                     </div>
                   ))}
                 </div>
                 <div>
-                  <label className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", marginBottom: 6, display: "block" }}>專案簡述</label>
+                  <label className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.5)", marginBottom: 6, display: "block" }}>專案簡述</label>
                   <textarea
                     rows={4}
                     placeholder="請簡述您的專案需求、預算區間與預期時程..."
@@ -1465,7 +1474,7 @@ ${formData.message || "未提供"}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     style={{ ...inputStyle, resize: "none" }}
                     onFocus={(e) => (e.target.style.borderColor = "rgba(0,240,255,0.4)")}
-                    onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.08)")}
+                    onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.12)")}
                   />
                 </div>
                 {error && (
@@ -1497,7 +1506,7 @@ ${formData.message || "未提供"}
         {/* LINE CTA */}
         <Reveal delay={0.2}>
           <div style={{ marginTop: 32, textAlign: "center" }}>
-            <p style={{ fontSize: 13, color: "rgba(255,255,255,0.2)", marginBottom: 12 }}>或直接透過 LINE 與我們聯繫</p>
+            <p style={{ fontSize: 13, color: "rgba(255,255,255,0.55)", marginBottom: 12 }}>或直接透過 LINE 與我們聯繫</p>
             <button style={{
               display: "inline-flex", alignItems: "center", gap: 8,
               padding: "12px 24px", borderRadius: 999, fontSize: 14, fontWeight: 600,
@@ -1522,7 +1531,7 @@ ${formData.message || "未提供"}
    ══════════════════════════════════════════════════════════════ */
 function Footer() {
   return (
-    <footer style={{ position: "relative", zIndex: 10, borderTop: "1px solid rgba(255,255,255,0.06)", background: "rgba(0,0,0,0.3)" }}>
+    <footer style={{ position: "relative", zIndex: 10, borderTop: "1px solid rgba(255,255,255,0.12)", background: "rgba(0,0,0,0.3)" }}>
       <div style={{ maxWidth: 1280, margin: "0 auto", padding: "64px 24px" }}>
         <div style={{ display: "grid", gap: 48, marginBottom: 48 }} className="grid-cols-1 md:grid-cols-4">
           {/* Brand */}
@@ -1539,7 +1548,7 @@ function Footer() {
                 數萃<span style={{ color: "#00f0ff" }}>科技</span>
               </span>
             </div>
-            <p style={{ fontSize: 12, color: "rgba(255,255,255,0.25)", lineHeight: 1.7, marginBottom: 16 }}>
+            <p style={{ fontSize: 12, color: "rgba(255,255,255,0.55)", lineHeight: 1.7, marginBottom: 16 }}>
               DataCrepe Technology Co., Ltd.
               <br />融合設計美學與系統工程的混合型數位公司。
             </p>
@@ -1547,13 +1556,13 @@ function Footer() {
               {[<Github size={16} />, <Linkedin size={16} />].map((ic, i) => (
                 <a key={i} href="#" style={{
                   width: 32, height: 32, borderRadius: 8,
-                  border: "1px solid rgba(255,255,255,0.08)",
+                  border: "1px solid rgba(255,255,255,0.12)",
                   display: "flex", alignItems: "center", justifyContent: "center",
-                  color: "rgba(255,255,255,0.3)", textDecoration: "none",
+                  color: "rgba(255,255,255,0.5)", textDecoration: "none",
                   transition: "all 0.2s",
                 }}
                   onMouseEnter={(e) => { e.currentTarget.style.color = "#00f0ff"; e.currentTarget.style.borderColor = "rgba(0,240,255,0.3)"; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.color = "rgba(255,255,255,0.3)"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)"; }}
+                  onMouseLeave={(e) => { e.currentTarget.style.color = "rgba(255,255,255,0.5)"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.12)"; }}
                 >{ic}</a>
               ))}
             </div>
@@ -1561,33 +1570,33 @@ function Footer() {
 
           {/* Solutions */}
           <div>
-            <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", letterSpacing: "0.12em", marginBottom: 16 }}>SOLUTIONS</h4>
+            <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.7)", letterSpacing: "0.12em", marginBottom: 16 }}>SOLUTIONS</h4>
             {["品牌體驗設計", "系統工程開發", "電子商務平台", "App 開發", "AI 智能整合"].map((l, i) => (
-              <a key={i} href="#solutions" style={{ display: "block", fontSize: 13, color: "rgba(255,255,255,0.25)", textDecoration: "none", marginBottom: 8, transition: "color 0.2s" }}
+              <a key={i} href="#solutions" style={{ display: "block", fontSize: 13, color: "rgba(255,255,255,0.45)", textDecoration: "none", marginBottom: 8, transition: "color 0.2s" }}
                 onMouseEnter={(e) => (e.target.style.color = "#00f0ff")}
-                onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.25)")}
+                onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.45)")}
               >{l}</a>
             ))}
           </div>
 
           {/* Contact */}
           <div>
-            <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", letterSpacing: "0.12em", marginBottom: 16 }}>CONTACT</h4>
-            <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: 13, color: "rgba(255,255,255,0.25)" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Mail size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> datacrepe.info@gmail.com</div>
-              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Phone size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> 0900-605-416</div>
-              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><MapPin size={14} style={{ color: "rgba(255,255,255,0.15)" }} /> 台北市信義區信義路五段 109 號 5F 之 8 </div>
+            <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.7)", letterSpacing: "0.12em", marginBottom: 16 }}>CONTACT</h4>
+            <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: 13, color: "rgba(255,255,255,0.55)" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Mail size={14} style={{ color: "rgba(255,255,255,0.45)" }} /> datacrepe.info@gmail.com</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><Phone size={14} style={{ color: "rgba(255,255,255,0.45)" }} /> 0900-605-416</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}><MapPin size={14} style={{ color: "rgba(255,255,255,0.45)" }} /> 台北市信義區信義路五段 109 號 5F </div>
             </div>
           </div>
 
           {/* Tech */}
           <div>
-            <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", letterSpacing: "0.12em", marginBottom: 16 }}>TECH KEYWORDS</h4>
+            <h4 className="font-mono" style={{ fontSize: 11, color: "rgba(255,255,255,0.7)", letterSpacing: "0.12em", marginBottom: 16 }}>TECH KEYWORDS</h4>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 4 }}>
               {["React", "Vue", "Next.js", "Node.js", "Python", "Go", "Laravel", "AWS", "GCP", "Docker", "K8s", "PostgreSQL", "Redis", "TypeScript", "GraphQL"].map((t, i) => (
                 <span key={i} className="font-mono" style={{
                   fontSize: 10, padding: "2px 8px", borderRadius: 4,
-                  border: "1px solid rgba(255,255,255,0.05)", color: "rgba(255,255,255,0.15)",
+                  border: "1px solid rgba(255,255,255,0.15)", color: "rgba(255,255,255,0.55)",
                 }}>{t}</span>
               ))}
             </div>
@@ -1595,20 +1604,20 @@ function Footer() {
         </div>
 
         {/* Trust badges */}
-        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: 24, padding: "32px 0", borderTop: "1px solid rgba(255,255,255,0.04)", borderBottom: "1px solid rgba(255,255,255,0.04)", marginBottom: 32 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: 24, padding: "32px 0", borderTop: "1px solid rgba(255,255,255,0.12)", borderBottom: "1px solid rgba(255,255,255,0.08)", marginBottom: 32 }}>
           {["ISO 27001 standards", "AWS Cloud", "Google Cloud Platform", "Awwwards Style", "OWASP Best Practice"].map((b, i) => (
-            <span key={i} className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.15)", letterSpacing: "0.12em" }}>{b}</span>
+            <span key={i} className="font-mono" style={{ fontSize: 10, color: "rgba(255,255,255,0.55)", letterSpacing: "0.12em" }}>{b}</span>
           ))}
         </div>
 
         {/* Bottom */}
-        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16, fontSize: 11, color: "rgba(255,255,255,0.15)" }}>
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16, fontSize: 11, color: "rgba(255,255,255,0.55)" }}>
           <span>© 2026 DataCrepe Technology Co., Ltd. 數萃科技股份有限公司 | 23088358</span>
           <div style={{ display: "flex", gap: 16 }}>
             {["隱私權政策", "服務條款", "Sitemap"].map((l, i) => (
               <a key={i} href="#" style={{ color: "inherit", textDecoration: "none", transition: "color 0.2s" }}
-                onMouseEnter={(e) => (e.target.style.color = "rgba(255,255,255,0.3)")}
-                onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.15)")}
+                onMouseEnter={(e) => (e.target.style.color = "rgba(255,255,255,0.8)")}
+                onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.55)")}
               >{l}</a>
             ))}
           </div>
